@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --sky-top: #4ec0ca;
+  --sky-bottom: #71c5cf;
+  --ground: #ded895;
+  --ground-edge: #99c356;
+  --pipe: #58c84a;
+  --pipe-dark: #3a8e2c;
+  --pipe-edge: #1a5018;
+  --bird-body: #ffd84a;
+  --bird-belly: #fff3a8;
+  --bird-wing: #e8a93a;
+  --bird-beak: #ff8b1a;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: #4ec0ca;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
